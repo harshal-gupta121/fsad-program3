@@ -1,0 +1,13 @@
+
+
+2. Install the dependencies (creates node_modules):
+       npm install
+
+3. Start the development server:
+       npm start
+
+4. Expected terminal output:
+       Compiled successfully!
+       Local: http://localhost:3000
+
+5. Keep this terminal running. Stop the server with Ctrl + C.
